@@ -6,3 +6,4 @@
     * [Accounts](./Accounts)
     * [Products](./Products)
     * [Categories](./Categories)
+    * [Proxy](./Proxy)
