@@ -30,7 +30,7 @@ Authorize by nfc-card with challenge-response
 
 ## `/api/v1/transaction/token`
 
-Request a auth token for a payment
+Request an auth token for a payment
 
 ### `POST`
 
