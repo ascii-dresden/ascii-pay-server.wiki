@@ -1,16 +1,14 @@
-# Transaction 
-
-## `/api/v1/categories?search=`
+# `/api/v1/categories?search=`
 
 Search for categories
 
-### `GET`
+## `GET`
 
-#### Request Parameter
+### Request Parameter
 
 * `search?`: `<<search string>>`
 
-#### Response body
+### Response body
 
 ```json
 [
@@ -23,17 +21,17 @@ Search for categories
 ]
 ```
 
-## `/api/v1/category/{category_id}`
+# `/api/v1/category/{category_id}`
 
 Search for categories
 
-### `GET`
+## `GET`
 
-#### Request Parameter
+### Request Parameter
 
 * `category_id`: `00000000-0000-0000-0000-000000000000`
 
-#### Response body
+### Response body
 
 ```json
 <<Category>>

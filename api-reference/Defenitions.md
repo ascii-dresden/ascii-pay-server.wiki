@@ -1,15 +1,13 @@
-# Defenitions 
-
 - Attributes that end with a question mark `?` (eg. `mail?`) are nullable.
 - All money related values are in cents.
 
-## `Permission`
+# `Permission`
 
 ```json
 ["DEFAULT", "MEMBER", "ADMIN"]
 ```
 
-## `Account`
+# `Account`
 
 ```json
 {
@@ -24,7 +22,7 @@
 }
 ```
 
-## `Price`
+# `Price`
 
 ```json
 {
@@ -33,7 +31,7 @@
 }
 ```
 
-## `Category`
+# `Category`
 
 ```json
 {
@@ -46,7 +44,7 @@
 }
 ```
 
-## `Product`
+# `Product`
 
 ```json
 {
@@ -62,7 +60,7 @@
 }
 ```
 
-## `Transaction`
+# `Transaction`
 
 ```json
 {

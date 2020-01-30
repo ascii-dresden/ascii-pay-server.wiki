@@ -1,16 +1,14 @@
-# Transaction 
-
-## `/api/v1/accounts?search=`
+# `/api/v1/accounts?search=`
 
 Search for accounts
 
-### `GET`
+## `GET`
 
-#### Request Parameter
+### Request Parameter
 
 * `search?`: `<<search string>>`
 
-#### Response body
+### Response body
 
 ```json
 [
@@ -26,17 +24,17 @@ Search for accounts
 ]
 ```
 
-## `/api/v1/account/{account_id}`
+# `/api/v1/account/{account_id}`
 
 Get account by id
 
-### `GET`
+## `GET`
 
-#### Request Parameter
+### Request Parameter
 
 * `account_id`: `00000000-0000-0000-0000-000000000000`
 
-#### Response body
+### Response body
 
 ```json
 <<Account>>

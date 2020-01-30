@@ -1,12 +1,10 @@
-# Identification 
-
-## `/api/v1/identify`
+# `/api/v1/identify`
 
 Use to identify a bar-/qr-code or a nfc card.
 
-### `POST`
+## `POST`
 
-#### Request Body
+### Request Body
 
 Identify bar-/qr-code
 ```json
@@ -34,7 +32,7 @@ Identify nfc-card with challenge-response
 }
 ```
 
-#### Response body
+### Response body
 
 Identifies as account
 ```json

@@ -1,16 +1,14 @@
-# Transaction 
-
-## `/api/v1/products?search=`
+# `/api/v1/products?search=`
 
 Search for products
 
-### `GET`
+## `GET`
 
-#### Request Parameter
+### Request Parameter
 
 * `search?`: `<<search string>>`
 
-#### Response body
+### Response body
 
 ```json
 [
@@ -24,17 +22,17 @@ Search for products
 ]
 ```
 
-## `/api/v1/product/{product_id}`
+# `/api/v1/product/{product_id}`
 
 Get product by id
 
-### `GET`
+## `GET`
 
-#### Request Parameter
+### Request Parameter
 
 * `product_id`: `00000000-0000-0000-0000-000000000000`
 
-#### Response body
+### Response body
 
 ```json
 <<Product>>

@@ -1,6 +1,4 @@
-# Transaction 
-
-## `Authentication`
+# `Authentication`
 
 Authorize by bar-/qr-code
 ```json
@@ -28,13 +26,13 @@ Authorize by nfc-card with challenge-response
 }
 ```
 
-## `/api/v1/transaction/token`
+# `/api/v1/transaction/token`
 
 Request an auth token for a payment
 
-### `POST`
+## `POST`
 
-#### Request Body
+### Request Body
 
 ```json
 {
@@ -43,7 +41,7 @@ Request an auth token for a payment
 }
 ```
 
-#### Response body
+### Response body
 
 Authroization successful
 ```json
@@ -63,13 +61,13 @@ nfc card needs challenge-response authentication
 }
 ```
 
-## `/api/v1/transaction/payment`
+# `/api/v1/transaction/payment`
 
 Request a payment with the given auth token
 
-### `POST`
+## `POST`
 
-#### Request Body
+### Request Body
 
 ```json
 {
@@ -81,7 +79,7 @@ Request a payment with the given auth token
 }
 ```
 
-#### Response body
+### Response body
 
 ```json
 {
