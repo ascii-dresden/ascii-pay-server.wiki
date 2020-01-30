@@ -1,39 +1,43 @@
-# Identification
+# Identification 
 
-`POST` `/api/v1/identify`
+## `/api/v1/identify`
 
-## Request Body
+Use to identify a bar-/qr-code or a nfc card.
+
+### `POST`
+
+#### Request Body
 
 Identify bar-/qr-code
-```
+```json
 {
     "type": "barcode",
-    "code": "<<barcode>>"
+    "code": "0000000"
 }
 ```
 
 Identify nfc-card
-```
+```json
 {
     "type": "nfc",
-    "id": "<<card-id>>"
+    "id": "00-00-00-00:00-00-00-00-00-00"
 }
 ```
 
 Identify nfc-card with challenge-response
-```
+```json
 {
     "type": "nfc-secret",
-    "id": "<<card-id>>",
+    "id": "00-00-00-00:00-00-00-00-00-00",
     "challenge": "<<challenge from server>>",
     "response": "<<calculated response>>"
 }
 ```
 
-## Response body
+#### Response body
 
 Identifies as account
-```
+```json
 {
     "type": "account",
     "account": <<Account>>
@@ -41,7 +45,7 @@ Identifies as account
 ```
 
 Identifies as product
-```
+```json
 {
     "type": "product",
     "account": <<Product>>
@@ -49,20 +53,20 @@ Identifies as product
 ```
 
 nfc card needs challenge-response authentication
-```
+```json
 {
     "type": "authentication-needed",
-    "id": "<<card-id>>",
+    "id": "00-00-00-00:00-00-00-00-00-00",
     "key": "<<encryption key for nfc card>>",
     "challenge": "<<challenge from server>>"
 }
 ```
 
 nfc card is in registration process, write card secrets
-```
+```json
 {
     "type": "write-key",
-    "id": "<<card-id>>",
+    "id": "00-00-00-00:00-00-00-00-00-00",
     "key": "<<encryption key for nfc card>>",
     "secret": "<<nfc card secret to be stored on the card>>"
 }
