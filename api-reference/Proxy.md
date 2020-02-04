@@ -111,9 +111,9 @@ A requested payment token was received at the proxy
 }
 ```
 
-The payment request has timed out
+The request has timed out
 ```json
 {
-    "type": "payment-timeout"
+    "type": "timeout"
 }
 ```
