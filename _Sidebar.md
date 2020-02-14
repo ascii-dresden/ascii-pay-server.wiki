@@ -3,6 +3,7 @@
     * [Definitions](./Defenitions)
     * [Identification](./Identification)
     * [Transaction](./Transaction)
+    * [Auth](./Auth)
     * [Accounts](./Accounts)
     * [Products](./Products)
     * [Categories](./Categories)
