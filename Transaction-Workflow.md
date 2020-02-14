@@ -1,0 +1,1 @@
+![Transaction Sequence Diagramm](https://user-images.githubusercontent.com/7440839/74541258-9933d180-4f41-11ea-9844-2f01df5c8f9e.png)
