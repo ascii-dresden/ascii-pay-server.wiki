@@ -21,9 +21,27 @@ Search for categories
 ]
 ```
 
+## `PUT`
+
+Create a new category
+
+### Request Parameter
+
+```json
+<<Category>>
+```
+
+### Response body
+
+```json
+{
+    "id": "00000000-0000-0000-0000-000000000000"
+}
+```
+
 # `/api/v1/category/{category_id}`
 
-Search for categories
+Get category by id
 
 ## `GET`
 
@@ -36,3 +54,23 @@ Search for categories
 ```json
 <<Category>>
 ```
+
+## `POST`
+
+Update a category
+
+### Request Parameter
+
+* `category_id`: `00000000-0000-0000-0000-000000000000`
+
+```json
+<<Category>>
+```
+
+## `DELETE`
+
+Delete a category
+
+### Request Parameter
+
+* `category_id`: `00000000-0000-0000-0000-000000000000`

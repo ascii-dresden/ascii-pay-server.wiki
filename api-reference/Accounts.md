@@ -1,8 +1,8 @@
 # `/api/v1/accounts?search=`
 
-Search for accounts
-
 ## `GET`
+
+Search for accounts
 
 ### Request Parameter
 
@@ -24,6 +24,24 @@ Search for accounts
 ]
 ```
 
+## `PUT`
+
+Create a new account
+
+### Request Parameter
+
+```json
+<<Account>>
+```
+
+### Response body
+
+```json
+{
+    "id": "00000000-0000-0000-0000-000000000000"
+}
+```
+
 # `/api/v1/account/{account_id}`
 
 Get account by id
@@ -39,3 +57,72 @@ Get account by id
 ```json
 <<Account>>
 ```
+
+## `POST`
+
+Update an account
+
+### Request Parameter
+
+* `account_id`: `00000000-0000-0000-0000-000000000000`
+
+```json
+<<Account>>
+```
+
+## `DELETE`
+
+Delete an account
+
+### Request Parameter
+
+* `account_id`: `00000000-0000-0000-0000-000000000000`
+
+# `/api/v1/account/{account_id}/barcode`
+
+## `PUT`
+
+Set a barcode
+
+### Request Parameter
+
+* `account_id`: `00000000-0000-0000-0000-000000000000`
+
+```json
+{
+    "barcode": "00000000"
+}
+```
+
+## `DELETE`
+
+Remove a barcode
+
+### Request Parameter
+
+* `account_id`: `00000000-0000-0000-0000-000000000000`
+
+# `/api/v1/account/{account_id}/nfc`
+
+## `PUT`
+
+Set a nfc tag
+
+### Request Parameter
+
+* `account_id`: `00000000-0000-0000-0000-000000000000`
+
+```json
+{
+    "nfc": "id",
+    "writeable": true
+}
+```
+
+## `DELETE`
+
+Remove a nfc tag
+
+### Request Parameter
+
+* `account_id`: `00000000-0000-0000-0000-000000000000`

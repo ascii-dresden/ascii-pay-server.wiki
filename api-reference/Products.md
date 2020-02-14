@@ -22,6 +22,24 @@ Search for products
 ]
 ```
 
+## `PUT`
+
+Create a new product
+
+### Request Parameter
+
+```json
+<<Product>>
+```
+
+### Response body
+
+```json
+{
+    "id": "00000000-0000-0000-0000-000000000000"
+}
+```
+
 # `/api/v1/product/{product_id}`
 
 Get product by id
@@ -37,3 +55,23 @@ Get product by id
 ```json
 <<Product>>
 ```
+
+## `POST`
+
+Update a product
+
+### Request Parameter
+
+* `product_id`: `00000000-0000-0000-0000-000000000000`
+
+```json
+<<Product>>
+```
+
+## `DELETE`
+
+Delete a product
+
+### Request Parameter
+
+* `product_id`: `00000000-0000-0000-0000-000000000000`
